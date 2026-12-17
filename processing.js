@@ -5,9 +5,8 @@
 /* KA Clone code 
 /* Created by John Resig
 Edited by Ikorac and Digits and Kineto for DK CodeLabs users
-/*
+/* Just edited on VSCode
 ******************/
-
 
 
 
