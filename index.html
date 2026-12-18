@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My Processing Sketch</title>
+  </head>
+  <body>
+    <canvas id="sketch"></canvas>
+
+    <script type="text/processing" data-processing-target="sketch">
+  void setup() {
+    size(400, 300);
+  }
+
+  void draw() {
+    background(240);
+    fill(255, 0, 0);
+    ellipse(width / 2, height / 2, 80, 80);
+  }
+</script>
+    <script src="./processing.js"></script>
+  </body>
+</html>
